@@ -15,7 +15,7 @@ export const SITE = {
     bills: "0xb3eEF5a2171AD232957de8dEd39FD960CeC45e06" as `0x${string}` | "",
     feeVault: "0xe76cdA71A7619aa2018AdC351A20928364230134" as `0x${string}` | "",
     /** The $BILL token, once launched on Montra. */
-    token: "" as `0x${string}` | "",
+    token: "0x3F6091c7B44EB404ca980b8285d77D22B687757C" as `0x${string}` | "",
   },
   /** Block Bills was deployed at. */
   deployBlock: 19997611,
